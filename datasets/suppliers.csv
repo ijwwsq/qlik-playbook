@@ -1,0 +1,13 @@
+SupplierID;SupplierName;Country;City;ContactEmail;Rating
+S001;Xiaomi Rus;Россия;Москва;sales@xiaomi.ru;4.5
+S002;Apple Distribution;США;Купертино;partners@apple.com;4.9
+S003;Notebook Trading;Китай;Шэньчжэнь;info@nbtrade.cn;4.2
+S004;Sound Solutions;Германия;Берлин;contact@soundsol.de;4.6
+S005;Samsung Electronics;Южная Корея;Сеул;sales@samsung.com;4.7
+S006;Kitchen Home Group;Италия;Милан;info@kithome.it;4.4
+S007;Men Fashion Ltd;Турция;Стамбул;sales@menfashion.tr;3.9
+S008;Elegance Wear;Италия;Рим;info@eleganceweave.it;4.3
+S009;Sport Global;Германия;Мюнхен;partners@sportglobal.de;4.6
+S010;FitLife Equipment;Россия;Санкт-Петербург;sales@fitlife.ru;4.1
+S011;Продтрейд;Россия;Краснодар;info@prodtrade.ru;4.0
+S012;Кондитер-Опт;Россия;Тула;sales@konditer.ru;4.2
